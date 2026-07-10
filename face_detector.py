@@ -1,13 +1,12 @@
 import cv2
 
-# Cargar los clasificadores (deben estar en la misma carpeta que este script)
+# Cargar los clasificadores 
 face_cascade = cv2.CascadeClassifier('haarcascade_frontalface_default.xml')
 eye_cascade = cv2.CascadeClassifier('haarcascade_eye.xml')
 
 # Inicializar la cámara
 cap = cv2.VideoCapture(0)
 
-# CONFIGURACIÓN CRÍTICA:
 # Forzamos el formato MJPG para evitar las rayas verdes en entornos virtuales (WSL/VM)
 cap.set(cv2.CAP_PROP_FOURCC, cv2.VideoWriter_fourcc(*'MJPG'))
 cap.set(cv2.CAP_PROP_FRAME_WIDTH, 640)

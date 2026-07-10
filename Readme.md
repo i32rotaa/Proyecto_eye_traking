@@ -2,10 +2,16 @@
 Este proyecto implementa un sistema de seguimiento de ojos y detección facial en tiempo real utilizando la librería **OpenCV** y clasificadores de **Haar Cascades**.
 
 ## Tecnologías y Conceptos
-* **Python**: Lenguaje principal.
-* **OpenCV (Computer Vision)**: Procesamiento de imagen.
-* **Haar Feature-based Cascade Classifiers**: Algoritmo utilizado para la detección de objetos (caras y ojos) basado en el aprendizaje automático.
-* **WSL2 (Windows Subsystem for Linux)**: Entorno de desarrollo para simulación de servidores.
+**Python**: Lenguaje principal.
+**OpenCV (Computer Vision)**: Procesamiento de imagen.
+**Haar Feature-based Cascade Classifiers**: Algoritmo utilizado para la detección de objetos (caras y ojos) basado en el aprendizaje automático.
+**WSL2 (Windows Subsystem for Linux)**: Entorno de desarrollo para simulación de servidores.
+
+## ¿Cómo funciona?
+Este proyecto utiliza Haar Cascades, una técnica de detección de objetos basada en aprendizaje automático.
+**Carga de modelos**: El script carga archivos .xml pre-entrenados que contienen las características de una cara y unos ojos.
+**Procesamiento**: Convierte el flujo de video a escala de grises para reducir el coste computacional.
+**Detección**: Aplica los clasificadores para identificar las regiones de interés (ROI) y dibujar rectángulos alrededor de ellas.
 
 ## Requisitos previos
 Para ejecutar este proyecto, asegúrate de tener instalado Python y las librerías necesarias:
